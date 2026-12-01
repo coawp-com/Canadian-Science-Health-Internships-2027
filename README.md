@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-**138 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**137 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -11,14 +11,14 @@ Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Inte
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 80 | 7 |
-| [Healthcare](#healthcare) | 58 | 5 |
+| [Science & Research](#science--research) | 78 | 7 |
+| [Healthcare](#healthcare) | 59 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
 ## Science & Research
 
-<sub>80 open roles</sub>
+<sub>78 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -91,9 +91,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **IKO** | Lab Technician, Co-op | Brampton, ON | Winter 2027<br><sub>12 months</sub> | Sep 23 | [Apply ↗](https://coawp.com/go/3fe7251f-2a22-4a70-9658-31b74c80bd2d?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Langham, SK | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/7739eafd-223b-4a94-a2e3-bb672bb91809?from=github-science-health) |
 | ↳ | Retail Field – Agronomy Assistant, Intern | Provost, AB | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/b42dc630-aa48-4a3b-a3ef-5cf398360e76?from=github-science-health) |
-| **Thermo Fisher** | Analytical Operations, Co-op | Mississauga, ON | — | Sep 22 | [Apply ↗](https://coawp.com/go/dab66e45-b44f-4411-8ced-b6ee29d2c6dc?from=github-science-health) |
-| ↳ | Research & Development, Co-op | Mississauga, ON | — | Sep 20 | [Apply ↗](https://coawp.com/go/eb13e0c4-a4f8-414d-b5ee-883a73be801f?from=github-science-health) |
-| **Nutrien** | Retail Field – Agronomy Assistant, Intern | Vauxhall, AB | Summer 2027<br><sub>4 months</sub> | Sep 17 | [Apply ↗](https://coawp.com/go/f6d33061-b7c5-4380-895c-b8e9e1233725?from=github-science-health) |
+| ↳ | Retail Field – Agronomy Assistant, Intern | Vauxhall, AB | Summer 2027<br><sub>4 months</sub> | Sep 17 | [Apply ↗](https://coawp.com/go/f6d33061-b7c5-4380-895c-b8e9e1233725?from=github-science-health) |
 | **SGS** | Laboratory Technician – Extractive Metallurgy, Co-op | Ontario | 8, 12 or 16 months | Sep 16 | [Apply ↗](https://coawp.com/go/cf5bc7cc-7575-4c85-b157-881d086ca220?from=github-science-health) |
 | **Canadian Natural Resources** | Geology – Mining, Intern | Calgary, AB | Winter, Summer, Fall 2027<br><sub>4 or 8 months</sub> | Sep 16 | [Apply ↗](https://coawp.com/go/94cb15c7-2bca-4a13-9baf-961ed13eadd8?from=github-science-health) |
 | **Dahrouge Geological Consulting** | Geologist-in-Training, Intern | Montréal, QC | — | Sep 8 | [Apply ↗](https://coawp.com/go/8f82efb9-7160-43a4-8486-5501c354cbc9?from=github-science-health) |
@@ -107,11 +105,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>58 open roles</sub>
+<sub>59 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Walmart** | Retail Pharmacy, Student | Canada | — | Nov 28 | [Apply ↗](https://coawp.com/go/d7c13808-5ec0-427d-a062-32f656271c3d?from=github-science-health) |
+| **Walmart** | Pharmacy, Intern | Canada | — | Nov 30 | [Apply ↗](https://coawp.com/go/bb1f8fa5-6a24-4386-bf72-8a5f21254f48?from=github-science-health) |
+| ↳ | Retail Pharmacy, Student | Canada | — | Nov 28 | [Apply ↗](https://coawp.com/go/d7c13808-5ec0-427d-a062-32f656271c3d?from=github-science-health) |
 | **Oak Valley Health** | Registered Practical Nurse – Integrated Stroke, Student | Markham, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/8aec0f82-3097-4fee-a4d3-3b8f8bf7bba3?from=github-science-health) |
 | ↳ | Registered Practical Nurse – Rehabilitation, Student | Markham, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/95d2dbef-382a-4ddd-867d-1918437f1ed4?from=github-science-health) |
 | **Walmart** | Retail Pharmacy, Student | Canada | — | Nov 26 | [Apply ↗](https://coawp.com/go/21ebe7aa-d78d-4560-a4fb-fd23d0781efa?from=github-science-health) |
