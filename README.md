@@ -11,7 +11,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 76 | 16 |
+| [Science & Research](#science--research) | 76 | 15 |
 | [Healthcare](#healthcare) | 43 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
