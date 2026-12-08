@@ -4,6 +4,8 @@
 
 **80 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
+Top cities: Toronto, Calgary, Montréal, Saskatoon and Simcoe. Terms: Winter, Summer and Fall 2027, mostly 4, 6, 8 or 12 months long.
+
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
 > [!TIP]
@@ -114,6 +116,24 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 <p align="right"><sub><a href="#canadian-science--health-internships-2027">Back to top</a></sub></p>
 
+## Questions
+
+### Where do these roles come from?
+
+From each employer's own job board, read every 2 hours. A role is added when the employer posts it and taken off when it closes, and Apply goes to the employer's own posting.
+
+### Internship or co-op?
+
+Both are here. A co-op is a work term taken as part of a school's co-op program; an internship usually isn't, and often runs one summer. Each role's Term column shows when it starts and how long it runs, where the posting says.
+
+### Can I use the data?
+
+Yes. Every role here is in [listings.json](listings.json), rewritten every 2 hours, under [CC BY 4.0](LICENSE): use it freely, with a link back to [coawp.com](https://coawp.com).
+
+### Who runs this list?
+
+[Jaskaran Shergill](https://github.com/jaskaran-shergill), who built [coawp.com](https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=science-health). A role closed, wrong or missing? [Open an issue](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027/issues/new/choose).
+
 ---
 
-<sub>Every role here is read from the employer's own job board by <a href="https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=science-health">coawp.com</a>, and this page is rewritten every 2 hours. Apply takes you to the employer's own posting. Spotted a closed role or a mistake? <a href="https://github.com/coawp-com/Canadian-Science-Health-Internships-2027/issues/new/choose">Report it</a>. Building something? Every role is in <a href="listings.json">listings.json</a>, free to use with a link back to coawp.com.</sub>
+<sub>Rewritten by <a href="https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=science-health">coawp.com</a> every 2 hours.</sub>
