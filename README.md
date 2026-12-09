@@ -2,9 +2,9 @@
 
 # Canadian Science & Health Internships 2027
 
-**81 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**82 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Toronto, Calgary, Montréal, Saskatoon and Simcoe. Terms: Winter, Summer and Fall 2027, mostly 4, 6, 8 or 12 months long.
+Top cities: Toronto, Calgary, Montréal, Saskatoon and Simcoe. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 64 | 4 |
-| [Healthcare](#healthcare) | 17 | 5 |
+| [Healthcare](#healthcare) | 18 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -93,12 +93,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>17 open roles</sub>
+<sub>18 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **University Health Network** | Clinical Extern (Nursing), Intern | Toronto, ON | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/717a46ea-1b40-4808-b209-ba754d050cc0?from=github-science-health) |
 | ↳ | Clinical Extern (Nursing), Intern | Toronto, ON | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/56901e83-5893-411f-99bf-59e4f798770f?from=github-science-health) |
+| ↳ | Clinical Extern (Nursing), Intern | Toronto, ON | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/297609ad-8260-45c4-a364-0c0d6ac96bb2?from=github-science-health) |
 | **Humber River Health** | Student Nurse Extern – Emergency | Toronto, ON | Winter 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/489692d1-d87d-41ce-957c-6b13193b09a4?from=github-science-health) |
 | **Sobeys** | Pharmacist, Intern | St. John's, NL | — | Dec 4 | [Apply ↗](https://coawp.com/go/92406d1c-2cd8-4346-8226-e194ef9b3e0c?from=github-science-health) |
 | **Oak Valley Health** | Pharmacy, Student | Markham, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/b0e18706-27a6-48c8-8f88-e41a99ecd00a?from=github-science-health) |
