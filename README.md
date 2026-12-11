@@ -2,9 +2,9 @@
 
 # Canadian Science & Health Internships 2027
 
-**88 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**86 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Toronto, Saskatoon, Calgary, Montréal and Simcoe. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
+Top cities: Toronto, Saskatoon, Calgary, Montréal and Winnipeg. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 68 | 4 |
+| [Science & Research](#science--research) | 66 | 4 |
 | [Healthcare](#healthcare) | 20 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>68 open roles</sub>
+<sub>66 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -39,8 +39,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Canola Parent Seed Summer Associate | Kamloops, BC | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5760e85f-ccc8-4260-8b06-80df7f3af265?from=github-science-health) |
 | ↳ | Canola Seed Production Summer Associate | Lethbridge, AB | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a07c84f5-f810-4f52-8e62-af25bc8d68f7?from=github-science-health) |
 | **Norfolk County** | Forest Management Technician, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/8cdd45fc-ec2a-490c-b23b-1678bc001005?from=github-science-health) |
-| ↳ | Forestry Crew Leader, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/568ccc81-91c2-4641-98de-10c8a12f90eb?from=github-science-health) |
-| ↳ | Forestry Crew Member, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a2680199-e3c7-402a-bd80-b08b8bc8e9b9?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Manitoba | Summer 2027<br><sub>4 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/c3b2fd58-1395-4b3d-b3e7-bce7c92a6192?from=github-science-health) |
 | **WSP** | Engineering Ecology, Intern<br><sub>Requires French</sub> | Montréal, QC<br>Sherbrooke, QC<br><sub>+1 more</sub> | — | Nov 27 | [Apply ↗](https://coawp.com/go/898d81fb-202a-4964-b598-8e10b185ea30?from=github-science-health) |
 | **CN** | Industrial Hygienist – Safety, Intern | Vaughan, ON | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/51202883-4eb7-40c2-a120-9d157554b27f?from=github-science-health) |
