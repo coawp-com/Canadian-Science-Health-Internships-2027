@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-**86 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**87 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Saskatoon, Calgary, Montréal and Winnipeg. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -13,17 +13,18 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 66 | 4 |
+| [Science & Research](#science--research) | 67 | 5 |
 | [Healthcare](#healthcare) | 20 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>66 open roles</sub>
+<sub>67 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Syngenta** | Technical Field, Intern | Saskatoon, SK | Summer 2027<br><sub>4 or 8 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/30e958cc-f7d4-47b4-b457-e6ab4b0fc0d4?from=github-science-health) |
 | **AECOM** | Environmental Science, Intern | Mississauga, ON | Winter, Summer 2027<br><sub>6 or 12 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/83986532-7936-4bf3-8609-3f1bfffb9214?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | North Battleford, SK | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/e5102220-c79c-4853-8f64-ebfa181f5a2d?from=github-science-health) |
 | **Kenvue** | Laboratory Technician, Co-op | Guelph, ON | 8 or 12 months | Dec 8 | [Apply ↗](https://coawp.com/go/bd0655b8-7e5a-4dec-9446-e67b680b8da3?from=github-science-health) |
