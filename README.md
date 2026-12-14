@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-**111 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**112 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Saskatoon, Calgary, Montréal and Winnipeg. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 69 | 4 |
+| [Science & Research](#science--research) | 70 | 4 |
 | [Healthcare](#healthcare) | 42 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>69 open roles</sub>
+<sub>70 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -84,6 +84,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Analysis Group** | Research Professional – HEOR & Epidemiology, Intern | Montréal, QC<br>Toronto, ON | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/3570f412-7cbe-4570-bbc7-1dcd58de0194?from=github-science-health) |
 | **Dahrouge Geological Consulting** | Geology, Intern | Montréal, QC | — | Sep 24 | [Apply ↗](https://coawp.com/go/54d7222b-d717-4b50-b073-046ed5baec52?from=github-science-health) |
 | **Strategic Natural Resource Consultants** | Students, Intern | Campbell River, BC<br>Port McNeill, BC<br><sub>+1 more</sub> | Summer 2027<br><sub>4 months</sub> | Sep 24 | [Apply ↗](https://coawp.com/go/4a0c5c9e-45c4-42b6-8552-9dc02dbafff9?from=github-science-health) |
+| **IKO** | Lab Technician, Co-op | Brampton, ON | Winter 2027<br><sub>12 months</sub> | Sep 23 | [Apply ↗](https://coawp.com/go/3fe7251f-2a22-4a70-9658-31b74c80bd2d?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Langham, SK | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/7739eafd-223b-4a94-a2e3-bb672bb91809?from=github-science-health) |
 | ↳ | Retail Field – Agronomy Assistant, Intern | Provost, AB | Summer 2027<br><sub>4 months</sub> | Sep 22 | [Apply ↗](https://coawp.com/go/b42dc630-aa48-4a3b-a3ef-5cf398360e76?from=github-science-health) |
 | ↳ | Retail Field – Agronomy Assistant, Intern | Vauxhall, AB | Summer 2027<br><sub>4 months</sub> | Sep 17 | [Apply ↗](https://coawp.com/go/f6d33061-b7c5-4380-895c-b8e9e1233725?from=github-science-health) |
