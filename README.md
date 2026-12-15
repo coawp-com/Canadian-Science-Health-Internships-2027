@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-**119 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**122 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Saskatoon, Toronto, Thunder Bay, Montréal and Calgary. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 72 | 9 |
-| [Healthcare](#healthcare) | 47 | 4 |
+| [Healthcare](#healthcare) | 50 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -101,11 +101,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>47 open roles</sub>
+<sub>50 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Municipality of Chatham-Kent** | Recreation Restorative Aide, Student | Chatham, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/4055f47a-2340-42ae-a27d-474d835c66af?from=github-science-health) |
+| ↳ | Personal Support Worker, Student | Chatham, ON | — | Dec 15 | [Apply ↗](https://coawp.com/go/aae234be-d221-4282-a6e8-499c98388402?from=github-science-health) |
 | **City of Thunder Bay** | Therapeutic Recreation Helper, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/b4d26949-c53c-4c74-9f00-b9e8ef3b5d48?from=github-science-health) |
+| **St. Joseph's Healthcare Hamilton** | Clinical Extern – Acute MH, Intern | Hamilton, ON | 6 months | Dec 14 | [Apply ↗](https://coawp.com/go/912c796a-a659-49e1-8b84-60f2c75105b7?from=github-science-health) |
 | **Scarborough Health Network** | Physiotherapist Extern – Allied Health, Intern | Canada | 11 months | Dec 10 | [Apply ↗](https://coawp.com/go/e1654c1d-ff4c-4c42-9afd-ee18fd20109c?from=github-science-health) |
 | **Cambridge Memorial Hospital** | Clinical Extern, Student | Cambridge, ON | — | Dec 10 | [Apply ↗](https://coawp.com/go/6e9ad8b2-a9de-49a3-9064-ba2fedde5059?from=github-science-health) |
 | **Humber River Health** | Student Nurse Extern – Emergency | Toronto, ON | Winter 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/0dbf59b5-3fd2-4dd0-b29c-f169e45d9a6a?from=github-science-health) |
