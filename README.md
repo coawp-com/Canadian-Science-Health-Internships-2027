@@ -2,9 +2,9 @@
 
 # Canadian Science & Health Internships 2027
 
-**115 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**119 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: Saskatoon, Toronto, Montréal, Calgary and Winnipeg. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
+Top cities: Saskatoon, Toronto, Thunder Bay, Montréal and Calgary. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -13,17 +13,20 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 69 | 6 |
-| [Healthcare](#healthcare) | 46 | 3 |
+| [Science & Research](#science--research) | 72 | 9 |
+| [Healthcare](#healthcare) | 47 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>69 open roles</sub>
+<sub>72 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of Thunder Bay** | Solid Waste and Recycling Field Operations, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/6e10ab2b-e276-465e-bc0a-61ab3119862b?from=github-science-health) |
+| ↳ | Technical Laboratory Assistant, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/b5ee2dbe-aaac-4e2a-9fb2-c79de036a725?from=github-science-health) |
+| ↳ | Urban Forestry, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ae9991a2-6d42-4d95-ade4-66aba2b5080f?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Barrhead, AB | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/0172b769-a20c-4a5c-8cda-825109fe257c?from=github-science-health) |
 | ↳ | Retail Field – Agronomy Assistant, Intern | Stony Plain, AB | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/31141171-0f1a-4d05-887e-f498e839c04d?from=github-science-health) |
 | ↳ | Retail Field – Agronomy Assistant, Intern | Fairview, AB | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/3ac196dc-c72d-4efa-b443-6f9f0d721557?from=github-science-health) |
@@ -98,10 +101,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>46 open roles</sub>
+<sub>47 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of Thunder Bay** | Therapeutic Recreation Helper, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/b4d26949-c53c-4c74-9f00-b9e8ef3b5d48?from=github-science-health) |
 | **Scarborough Health Network** | Physiotherapist Extern – Allied Health, Intern | Canada | 11 months | Dec 10 | [Apply ↗](https://coawp.com/go/e1654c1d-ff4c-4c42-9afd-ee18fd20109c?from=github-science-health) |
 | **Cambridge Memorial Hospital** | Clinical Extern, Student | Cambridge, ON | — | Dec 10 | [Apply ↗](https://coawp.com/go/6e9ad8b2-a9de-49a3-9064-ba2fedde5059?from=github-science-health) |
 | **Humber River Health** | Student Nurse Extern – Emergency | Toronto, ON | Winter 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/0dbf59b5-3fd2-4dd0-b29c-f169e45d9a6a?from=github-science-health) |
