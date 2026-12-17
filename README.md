@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-**125 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**124 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Saskatoon, Thunder Bay, Montréal and Calgary. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 74 | 15 |
-| [Healthcare](#healthcare) | 51 | 8 |
+| [Healthcare](#healthcare) | 50 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -103,7 +103,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>51 open roles</sub>
+<sub>50 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -131,7 +131,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Humber River Health** | Nurse Extern – Critical Care, Intern | Toronto, ON | — | Nov 24 | [Apply ↗](https://coawp.com/go/b8de6e4f-cc4c-4d80-bdcf-bd1338f838e9?from=github-science-health) |
 | **Park Place Seniors Living** | Recreation Aide, Student | Medicine Hat, AB | — | Nov 23 | [Apply ↗](https://coawp.com/go/5e62f703-5b8c-48e3-9b2f-f5ba3dc52ce0?from=github-science-health) |
 | **Monarch House** | Volunteer, Intern | Guildford, BC | — | Nov 22 | [Apply ↗](https://coawp.com/go/79dff008-b23d-4093-bec0-24809e110a02?from=github-science-health) |
-| ↳ | Volunteer, Intern | Langley, BC | — | Nov 22 | [Apply ↗](https://coawp.com/go/e7f7fa04-5639-4c0c-8db5-54f8105b960b?from=github-science-health) |
 | **Walmart** | Retail Pharmacy, Student | Canada | — | Nov 22 | [Apply ↗](https://coawp.com/go/f51ff416-e8c8-4a43-9f86-93fc86e764a4?from=github-science-health) |
 | ↳ | Pharmacy, Intern | Saskatoon, SK | — | Nov 18 | [Apply ↗](https://coawp.com/go/315f25dc-81eb-4e88-a1aa-2e55de2d730e?from=github-science-health) |
 | ↳ | Retail Pharmacy, Student | Coquitlam, BC | — | Nov 18 | [Apply ↗](https://coawp.com/go/2e8189e2-754c-4a65-bf0a-37aace6d9532?from=github-science-health) |
