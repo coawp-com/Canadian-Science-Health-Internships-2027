@@ -13,17 +13,19 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 84 | 20 |
-| [Healthcare](#healthcare) | 53 | 8 |
+| [Science & Research](#science--research) | 85 | 22 |
+| [Healthcare](#healthcare) | 52 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>84 open roles</sub>
+<sub>85 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Canadian Natural Resources** | Environmental Reclamation – Oil Sands, Intern | Fort McMurray, AB | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/953f8d60-81d0-4ce4-801e-528bfa18b5e7?from=github-science-health) |
+| **Triton Environmental Consultants** | Environmental Technician, Intern | Kamloops, BC<br>Vernon, BC | — | Dec 21 | [Apply ↗](https://coawp.com/go/54430267-2cfc-46eb-bf14-e5ae85cb481e?from=github-science-health) |
 | **Pharmascience** | Pharmaceutical Development, Intern | Candiac, QC | Summer 2027<br><sub>8 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/5c8db03e-d730-44e9-8994-d6c58bcd9e32?from=github-science-health) |
 | **Bunge** | Quality Food Safety, Co-op | Oakville, ON | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/0bbbe1da-21bc-42c1-a5bf-7af5c6ae9237?from=github-science-health) |
 | **Colas Canada** | Environment, Intern | Lévis, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/6f6ac71e-f6d6-4562-a730-d6777582a56d?from=github-science-health) |
@@ -72,7 +74,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Forsite Consultants** | Forestry – Timber Development and Silviculture, Intern | British Columbia<br><sub>Remote</sub> | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/73c6cbbb-75d7-4f66-9c27-172fdb23058f?from=github-science-health) |
 | **Alcoa** | Technologist – LAB/​ENV/​Energy Sector, Intern | Quebec | Winter 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/57daaf0a-a8af-43c5-b7c6-768b25cd4982?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/67b5c50a-673a-4ef2-b203-d03166283c5c?from=github-science-health) |
-| ↳ | Geology, Co-op | Saskatoon, SK | 16 months | Nov 19 | [Apply ↗](https://coawp.com/go/4f2458ad-bb10-4647-b6ef-30119132a43f?from=github-science-health) |
 | ↳ | Geophysics Support, Co-op | Saskatoon, SK | — | Nov 19 | [Apply ↗](https://coawp.com/go/37d8f946-4293-47b8-b1cf-399cde6315db?from=github-science-health) |
 | **Fleetway** | Geological, Intern | Saint John, NB | — | Nov 16 | [Apply ↗](https://coawp.com/go/2728246d-14cf-4c53-ba65-f0e617eb0794?from=github-science-health) |
 | **J.D. Irving** | Geological, Intern | Saint John, NB | — | Nov 16 | [Apply ↗](https://coawp.com/go/43cd5be4-d93a-4ca1-86c7-257e47f1efd9?from=github-science-health) |
@@ -113,7 +114,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>53 open roles</sub>
+<sub>52 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -132,7 +133,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **University Health Network** | Clinical Extern (Nursing), Intern | Toronto, ON | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/717a46ea-1b40-4808-b209-ba754d050cc0?from=github-science-health) |
 | ↳ | Clinical Extern (Nursing), Intern | Toronto, ON | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/56901e83-5893-411f-99bf-59e4f798770f?from=github-science-health) |
 | ↳ | Clinical Extern (Nursing), Intern | Toronto, ON | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/297609ad-8260-45c4-a364-0c0d6ac96bb2?from=github-science-health) |
-| **Sobeys** | Pharmacist, Intern | St. John's, NL | — | Dec 4 | [Apply ↗](https://coawp.com/go/92406d1c-2cd8-4346-8226-e194ef9b3e0c?from=github-science-health) |
 | **Humber River Health** | Nurse Extern – Critical Care, Intern | Toronto, ON | — | Dec 1 | [Apply ↗](https://coawp.com/go/29dfab0d-c0d1-4778-83f7-d050e1a30d52?from=github-science-health) |
 | **Walmart** | Pharmacy, Intern | Canada | — | Nov 30 | [Apply ↗](https://coawp.com/go/bb1f8fa5-6a24-4386-bf72-8a5f21254f48?from=github-science-health) |
 | ↳ | Retail Pharmacy, Student | Camrose, AB | — | Nov 30 | [Apply ↗](https://coawp.com/go/65188c3c-1812-4807-a2f5-3048a519596a?from=github-science-health) |
