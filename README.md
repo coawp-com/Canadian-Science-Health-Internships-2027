@@ -13,8 +13,8 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 85 | 24 |
-| [Healthcare](#healthcare) | 53 | 9 |
+| [Science & Research](#science--research) | 85 | 17 |
+| [Healthcare](#healthcare) | 53 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -28,6 +28,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Stantec** | Environmental Services, Intern | Regina, SK<br>Saskatoon, SK | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/17184e9b-2656-4a4a-aa0b-48116196faf2?from=github-science-health) |
 | **Canadian Natural Resources** | Environmental Reclamation – Oil Sands, Intern | Fort McMurray, AB | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/953f8d60-81d0-4ce4-801e-528bfa18b5e7?from=github-science-health) |
 | **Triton Environmental Consultants** | Environmental Technician, Intern | Kamloops, BC<br>Vernon, BC | — | Dec 21 | [Apply ↗](https://coawp.com/go/54430267-2cfc-46eb-bf14-e5ae85cb481e?from=github-science-health) |
+| **OPG** | Science & Environment, Co-op | Oshawa, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/b16dd64b-cd46-4c57-b530-86bf3d44ea0b?from=github-science-health) |
 | **Pharmascience** | Pharmaceutical Development, Intern | Candiac, QC | Summer 2027<br><sub>8 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/5c8db03e-d730-44e9-8994-d6c58bcd9e32?from=github-science-health) |
 | **Bunge** | Quality Food Safety, Co-op | Oakville, ON | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/0bbbe1da-21bc-42c1-a5bf-7af5c6ae9237?from=github-science-health) |
 | **Colas Canada** | Environment, Intern | Lévis, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/6f6ac71e-f6d6-4562-a730-d6777582a56d?from=github-science-health) |
@@ -87,7 +88,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **BASF** | Agronomic Excellence Summer Associate | Winnipeg, MB | Summer 2027<br><sub>4 or 6 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/0838f561-5db3-48da-8fce-383d50280a10?from=github-science-health) |
 | **Alamos Gold** | Geology, Intern | Ontario | Summer 2027<br><sub>12 or 16 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/7029ee10-3cd2-472a-8d02-dc74823f42cd?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Deloraine, MB | Summer 2027<br><sub>4 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/bd241033-791d-43f4-9a53-47c9af06e866?from=github-science-health) |
-| **Skeena Resources** | Mine Geology, Co-op | Kitimat, BC | Winter 2027<br><sub>8 months</sub> | Oct 27 | [Apply ↗](https://coawp.com/go/2ca1c78a-7eaf-45b3-b0b7-4dfdae746c6c?from=github-science-health) |
 | **Fleetway** | Silviculture Assistant, Student | Chipman, NB | Summer 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/a5664ca1-1296-4611-8fe9-e48df2712b1e?from=github-science-health) |
 | **AtkinsRéalis** | Environment, Intern<br><sub>Requires French</sub> | Canada | — | Oct 25 | [Apply ↗](https://coawp.com/go/2d260eba-53ac-4d44-b551-fe830d6402e0?from=github-science-health) |
 | **Simplot** | Agronomist, Intern | Saskatchewan | — | Oct 23 | [Apply ↗](https://coawp.com/go/8e252c3a-f92a-4740-ba69-a23049de343a?from=github-science-health) |
