@@ -13,14 +13,14 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 85 | 23 |
-| [Healthcare](#healthcare) | 52 | 8 |
+| [Science & Research](#science--research) | 84 | 23 |
+| [Healthcare](#healthcare) | 53 | 9 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>85 open roles</sub>
+<sub>84 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -62,7 +62,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **SSR Mining** | Exploration, Intern | Saskatoon, SK | Summer 2027<br><sub>5 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/979ca1b1-d154-408e-92a6-38d72d8e3a92?from=github-science-health) |
 | **BASF** | Agronomic Excellence Summer Associate | Strathmore, AB | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/74af9de7-ac4e-45fe-ada4-63609a4d1545?from=github-science-health) |
 | ↳ | Canola Breeding Summer Associate | Saskatoon, SK | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a0105343-0521-4978-b27b-1cc29903e34a?from=github-science-health) |
-| ↳ | Canola Parent Seed Summer Associate | Kamloops, BC | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5760e85f-ccc8-4260-8b06-80df7f3af265?from=github-science-health) |
 | ↳ | Canola Seed Production Summer Associate | Lethbridge, AB | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a07c84f5-f810-4f52-8e62-af25bc8d68f7?from=github-science-health) |
 | **Danaher (Cytiva, Precision NanoSystems)** | R&D Formulation, Co-op | Vancouver, BC | — | Nov 30 | [Apply ↗](https://coawp.com/go/3515a25c-5adb-4f77-a1a3-614d4d79e4c3?from=github-science-health) |
 | **Norfolk County** | Forest Management Technician, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/8cdd45fc-ec2a-490c-b23b-1678bc001005?from=github-science-health) |
@@ -114,10 +113,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>52 open roles</sub>
+<sub>53 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Sinai Health** | Nursing Clinical Extern, Intern | Toronto, ON | — | Dec 21 | [Apply ↗](https://coawp.com/go/1cd2b8ed-1264-4ceb-9bfe-096c3fe47736?from=github-science-health) |
 | **Halton Region** | Communicable Disease, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/7fab52c2-14c5-43e6-b642-75ac96da16dd?from=github-science-health) |
 | ↳ | Substance Use Prevention and Harm Reduction, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/a90b5dbc-bae4-483e-b7fe-8d991cbcb60d?from=github-science-health) |
 | ↳ | West Nile Virus, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/6e2d3e5c-7538-48b6-beb4-edcb2ed997ab?from=github-science-health) |
