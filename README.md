@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 85 | 22 |
+| [Science & Research](#science--research) | 85 | 23 |
 | [Healthcare](#healthcare) | 52 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
@@ -24,6 +24,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Stantec** | Environmental Services, Intern | Regina, SK<br>Saskatoon, SK | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/17184e9b-2656-4a4a-aa0b-48116196faf2?from=github-science-health) |
 | **Canadian Natural Resources** | Environmental Reclamation – Oil Sands, Intern | Fort McMurray, AB | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/953f8d60-81d0-4ce4-801e-528bfa18b5e7?from=github-science-health) |
 | **Triton Environmental Consultants** | Environmental Technician, Intern | Kamloops, BC<br>Vernon, BC | — | Dec 21 | [Apply ↗](https://coawp.com/go/54430267-2cfc-46eb-bf14-e5ae85cb481e?from=github-science-health) |
 | **Pharmascience** | Pharmaceutical Development, Intern | Candiac, QC | Summer 2027<br><sub>8 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/5c8db03e-d730-44e9-8994-d6c58bcd9e32?from=github-science-health) |
@@ -70,7 +71,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CN** | Industrial Hygienist – Safety, Intern | Vaughan, ON | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/51202883-4eb7-40c2-a120-9d157554b27f?from=github-science-health) |
 | **Elk Valley Resources** | Environmental Science, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/1dbfd3b3-373a-4b9b-a43b-510bcb8d5dc1?from=github-science-health) |
 | ↳ | Geology, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/e3091019-2e07-4840-bf00-eecc1d88ac31?from=github-science-health) |
-| **SGS** | Laboratory Technician, Intern | Québec, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/e7d8d270-aa4d-4d2c-b3fd-5fc6b49764e6?from=github-science-health) |
 | **Forsite Consultants** | Forestry – Timber Development and Silviculture, Intern | British Columbia<br><sub>Remote</sub> | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/73c6cbbb-75d7-4f66-9c27-172fdb23058f?from=github-science-health) |
 | **Alcoa** | Technologist – LAB/​ENV/​Energy Sector, Intern | Quebec | Winter 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/57daaf0a-a8af-43c5-b7c6-768b25cd4982?from=github-science-health) |
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/67b5c50a-673a-4ef2-b203-d03166283c5c?from=github-science-health) |
