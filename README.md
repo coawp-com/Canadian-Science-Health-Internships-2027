@@ -2,13 +2,13 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **150 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 22, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **150 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Saskatoon, Oakville, Thunder Bay and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 33 added in the past 7 days</sub>
+<sub>The newest 5 of 22 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 92 | 22 |
-| [Healthcare](#healthcare) | 58 | 11 |
+| [Science & Research](#science--research) | 92 | 15 |
+| [Healthcare](#healthcare) | 58 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
