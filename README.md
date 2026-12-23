@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-**145 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**147 open internships, co-ops and student jobs** in lab and field science, research and healthcare across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Toronto, Saskatoon, Oakville, Thunder Bay and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -13,17 +13,18 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 88 | 20 |
-| [Healthcare](#healthcare) | 57 | 10 |
+| [Science & Research](#science--research) | 89 | 21 |
+| [Healthcare](#healthcare) | 58 | 11 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>88 open roles</sub>
+<sub>89 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Eldorado Gold Quebec** | Exploration Geology, Intern | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/568fe569-febb-4648-9eec-321a6cd5967f?from=github-science-health) |
 | **Boehringer Ingelheim Canada** | Health Outcomes Research, Intern | Burlington, ON | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/44ecc343-0ef0-4c52-a30f-e02ec87e3c8f?from=github-science-health) |
 | ↳ | Outcomes Research, Intern | Burlington, ON | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/48597a87-42fc-4c16-b532-2b3c1916b70f?from=github-science-health) |
 | **SGS** | Laboratory Technician, Intern | Québec, QC | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/3f6c0ec7-b95d-46fe-a190-b7ba513f8b42?from=github-science-health) |
@@ -117,10 +118,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>57 open roles</sub>
+<sub>58 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Eldorado Gold Quebec** | Nursing Care, Intern | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/a43d28ab-0e60-4c93-ae3f-59981dd5c89b?from=github-science-health) |
 | **Sinai Health** | Nursing Clinical Extern, Intern | Toronto, ON | — | Dec 21 | [Apply ↗](https://coawp.com/go/1cd2b8ed-1264-4ceb-9bfe-096c3fe47736?from=github-science-health) |
 | **Walmart** | Retail Pharmacy, Student | Toronto, ON | — | Dec 20 | [Apply ↗](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-science-health) |
 | ↳ | Retail Pharmacy, Student | Ontario | — | Dec 19 | [Apply ↗](https://coawp.com/go/975a0f1c-cc72-4f19-8b30-ca0ff51d1d0e?from=github-science-health) |
