@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **150 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **148 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Saskatoon, Oakville, Thunder Bay and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 92 | 15 |
-| [Healthcare](#healthcare) | 58 | 7 |
+| [Healthcare](#healthcare) | 56 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -115,7 +115,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>58 open roles</sub>
+<sub>56 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -127,11 +127,9 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | West Nile Virus, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/6e2d3e5c-7538-48b6-beb4-edcb2ed997ab?from=github-science-health) |
 | **Oak Valley Health** | Clinical Extern (Nursing Students) – Post Partum, Intern | Markham, ON | — | Dec 16 | [Apply ↗](https://coawp.com/go/f4f5b3d1-145e-4221-af3c-4760ad655f37?from=github-science-health) |
 | **McKesson** | Pharmacy Student, Intern | Surrey, BC | — | Dec 15 | [Apply ↗](https://coawp.com/go/da7720ef-9d64-402e-81d6-fbc373c07cb4?from=github-science-health) |
-| **University Health Network** | Registered Practical Nurse – Progressive Rehabilitation, Intern | Toronto, ON | — | Dec 15 | [Apply ↗](https://coawp.com/go/4b187e5b-cadb-4f79-9bfb-46404f5f657a?from=github-science-health) |
 | **Municipality of Chatham-Kent** | Recreation Restorative Aide, Student | Chatham, ON | Summer 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/4055f47a-2340-42ae-a27d-474d835c66af?from=github-science-health) |
 | ↳ | Personal Support Worker, Student | Chatham, ON | — | Dec 15 | [Apply ↗](https://coawp.com/go/aae234be-d221-4282-a6e8-499c98388402?from=github-science-health) |
 | **City of Thunder Bay** | Therapeutic Recreation Helper, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/b4d26949-c53c-4c74-9f00-b9e8ef3b5d48?from=github-science-health) |
-| **St. Joseph's Healthcare Hamilton** | Clinical Extern – Acute MH, Intern | Hamilton, ON | 6 months | Dec 14 | [Apply ↗](https://coawp.com/go/912c796a-a659-49e1-8b84-60f2c75105b7?from=github-science-health) |
 | **Scarborough Health Network** | Physiotherapist Extern – Allied Health, Intern | Canada | 11 months | Dec 10 | [Apply ↗](https://coawp.com/go/e1654c1d-ff4c-4c42-9afd-ee18fd20109c?from=github-science-health) |
 | **Cambridge Memorial Hospital** | Clinical Extern, Student | Cambridge, ON | — | Dec 10 | [Apply ↗](https://coawp.com/go/6e9ad8b2-a9de-49a3-9064-ba2fedde5059?from=github-science-health) |
 | **Humber River Health** | Student Nurse Extern – Emergency | Toronto, ON | Winter 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/0dbf59b5-3fd2-4dd0-b29c-f169e45d9a6a?from=github-science-health) |
