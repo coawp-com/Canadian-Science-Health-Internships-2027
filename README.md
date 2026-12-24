@@ -2,13 +2,13 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **148 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **147 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Toronto, Saskatoon, Oakville, Thunder Bay and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 22 added in the past 7 days</sub>
+<sub>The newest 5 of 21 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 92 | 15 |
+| [Science & Research](#science--research) | 91 | 14 |
 | [Healthcare](#healthcare) | 56 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>92 open roles</sub>
+<sub>91 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -50,7 +50,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Bunge** | Quality Food Safety, Co-op | Oakville, ON | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/0bbbe1da-21bc-42c1-a5bf-7af5c6ae9237?from=github-science-health) |
 | **Colas** | Environment, Intern | Lévis, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/6f6ac71e-f6d6-4562-a730-d6777582a56d?from=github-science-health) |
 | **Government of Nova Scotia** | Summer Students – Forestry, Student | Truro, NS | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/8e724aec-4c9c-4afa-949c-97b9dd012d22?from=github-science-health) |
-| **WSP** | Geochemistry, Intern | Toronto, ON<br>Hamilton, ON<br><sub>+1 more</sub> | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/050f409d-e118-48f2-827a-47450ebc4f3c?from=github-science-health) |
 | **Boehringer Ingelheim** | Health Economics & Pricing, Intern | Burlington, ON | Summer 2027<br><sub>8 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/6233b6ec-443f-42c8-be73-b2f84f1e2d09?from=github-science-health) |
 | ↳ | Health Economics and Pricing, Co-op | Burlington, ON | Summer 2027<br><sub>8 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/af3299bd-72a9-4e44-b99a-da8d58c049a6?from=github-science-health) |
 | **Halton Region** | Climate Change Response & Sustainability, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/26cde35f-c696-4027-9744-c3c1735e3141?from=github-science-health) |
