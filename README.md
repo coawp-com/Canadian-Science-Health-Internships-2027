@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **126 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **125 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Saskatoon, Oakville, Toronto, Burlington and Québec. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 86 | 5 |
+| [Science & Research](#science--research) | 85 | 5 |
 | [Healthcare](#healthcare) | 40 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>86 open roles</sub>
+<sub>85 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -90,7 +90,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Alamos Gold** | Geology, Intern | Ontario | Summer 2027<br><sub>12 or 16 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/7029ee10-3cd2-472a-8d02-dc74823f42cd?from=github-science-health) |
 | **Fleetway** | Silviculture Assistant, Student | Chipman, NB | Summer 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/a5664ca1-1296-4611-8fe9-e48df2712b1e?from=github-science-health) |
 | **AtkinsRéalis** | Environment, Intern<br><sub>Requires French</sub> | Montréal, QC<br>Québec, QC | — | Oct 25 | [Apply ↗](https://coawp.com/go/2d260eba-53ac-4d44-b551-fe830d6402e0?from=github-science-health) |
-| **Simplot** | Agronomist, Intern | [Saskatchewan](https://coawp.com/go/8e252c3a-f92a-4740-ba69-a23049de343a?from=github-science-health)<br>[Pincher Creek, AB](https://coawp.com/go/fd1bd5b2-4f45-4aca-a9f5-f2afaf240ba2?from=github-science-health) | — | Oct 23 | [Apply ↗](https://coawp.com/go/8e252c3a-f92a-4740-ba69-a23049de343a?from=github-science-health) |
+| **Simplot** | Agronomist, Intern | Saskatchewan | — | Oct 23 | [Apply ↗](https://coawp.com/go/8e252c3a-f92a-4740-ba69-a23049de343a?from=github-science-health) |
 | **Type One Energy Group** | Computational Physicist, Intern | Vancouver, BC | Summer 2027<br><sub>3 months</sub> | Oct 22 | [Apply ↗](https://coawp.com/go/e76370df-0ee8-4a71-afcf-e55bc727ec00?from=github-science-health) |
 | **Nutrien** | Laboratory, Intern | Saskatoon, SK | — | Oct 21 | [Apply ↗](https://coawp.com/go/ce3158ff-fb30-4536-8add-dcc71201cc8c?from=github-science-health) |
 | **Thermo Fisher** | Lab Execution Systems, Co-op | Mississauga, ON | 9 or 12 months | Oct 15 | [Apply ↗](https://coawp.com/go/23bcbadf-b7a0-47f2-ac4c-c69a8be7e23f?from=github-science-health) |
