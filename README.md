@@ -2,13 +2,13 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **128 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **128 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Saskatoon, Oakville, Toronto, Burlington and Québec. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 8 added in the past 7 days</sub>
+<sub>4 roles added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -16,7 +16,6 @@ Top cities: Saskatoon, Oakville, Toronto, Burlington and Québec. Terms: Winter 
 | **Walmart** | Retail Pharmacy, Student | Bedford, NS | — | Dec 27 | [Apply ↗](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health) |
 | **FPInnovations** | Silviculture, Intern<br><sub>Requires French</sub> | Québec, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/f7c86100-7058-4cc9-93cb-3ace0abe50c1?from=github-science-health) |
 | **Pharmascience** | Laboratory, Intern | Candiac, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/a93d16df-608f-4d40-be43-7b64573a2a05?from=github-science-health) |
-| **Saskatchewan Health Authority** | Student | Yorkton, SK | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/8cf6c7f0-9e1a-4823-9bff-16c5db854776?from=github-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -25,8 +24,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 85 | 5 |
-| [Healthcare](#healthcare) | 43 | 3 |
+| [Science & Research](#science--research) | 85 | 3 |
+| [Healthcare](#healthcare) | 43 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
