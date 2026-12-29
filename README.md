@@ -2,16 +2,17 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **129 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **130 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
-Top cities: Saskatoon, Oakville, Toronto, Burlington and Québec. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
+Top cities: Saskatoon, Oakville, Toronto, Burlington and Montréal. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 ## New this week
 
-<sub>4 roles added in the past 7 days</sub>
+<sub>5 roles added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-science-health) |
 | **BASF** | Canola Breeding Summer Associate | Regina, SK | Summer 2027<br><sub>4 or 6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-science-health) |
 | **Walmart** | Retail Pharmacy, Student | Bedford, NS | — | Dec 27 | [Apply ↗](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health) |
 | **FPInnovations** | Silviculture, Intern<br><sub>Requires French</sub> | Québec, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/f7c86100-7058-4cc9-93cb-3ace0abe50c1?from=github-science-health) |
@@ -24,17 +25,18 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 85 | 3 |
+| [Science & Research](#science--research) | 86 | 4 |
 | [Healthcare](#healthcare) | 44 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>85 open roles</sub>
+<sub>86 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-science-health) |
 | **BASF** | Canola Breeding Summer Associate | [Regina, SK](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-science-health)<br>[Saskatoon, SK](https://coawp.com/go/a0105343-0521-4978-b27b-1cc29903e34a?from=github-science-health) | Summer 2027<br><sub>4 or 6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-science-health) |
 | **FPInnovations** | Silviculture, Intern<br><sub>Requires French</sub> | Québec, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/f7c86100-7058-4cc9-93cb-3ace0abe50c1?from=github-science-health) |
 | **Pharmascience** | Laboratory, Intern | Candiac, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/a93d16df-608f-4d40-be43-7b64573a2a05?from=github-science-health) |
