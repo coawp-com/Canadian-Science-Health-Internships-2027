@@ -2,21 +2,21 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **131 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **133 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Saskatoon, Montréal, Oakville, Toronto and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 6 added in the past 7 days</sub>
+<sub>The newest 5 of 8 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Pharmascience** | Industrial Hygiene & Toxicology, Intern | Montréal, QC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/b3a51826-e68d-4f2f-b1e2-5f7fcf667893?from=github-science-health) |
+| **County of Grey** | Nursing, Student | Markdale, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/0a576ca2-f6af-433d-bbdf-1264ee82b9bb?from=github-science-health) |
+| ↳ | Nursing, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/3e000faa-ffdc-48ef-b770-3da40aceb7d0?from=github-science-health) |
 | **CN** | Occupational Health Services, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6efe0f7a-7004-40d1-a874-e078f9178df0?from=github-science-health) |
 | **BASF** | Canola Breeding Summer Associate | Regina, SK | Summer 2027<br><sub>4 or 6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f0bfbad1-ffac-4625-9412-d7f917cdd9f3?from=github-science-health) |
-| **Walmart** | Retail Pharmacy, Student | Bedford, NS | — | Dec 27 | [Apply ↗](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health) |
-| **FPInnovations** | Silviculture, Intern<br><sub>Requires French</sub> | Québec, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/f7c86100-7058-4cc9-93cb-3ace0abe50c1?from=github-science-health) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 86 | 4 |
-| [Healthcare](#healthcare) | 45 | 2 |
+| [Healthcare](#healthcare) | 47 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -110,10 +110,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>45 open roles</sub>
+<sub>47 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **County of Grey** | Nursing, Student | Markdale, ON | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/0a576ca2-f6af-433d-bbdf-1264ee82b9bb?from=github-science-health) |
+| ↳ | Nursing, Student | Owen Sound, ON | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/3e000faa-ffdc-48ef-b770-3da40aceb7d0?from=github-science-health) |
 | **CN** | Occupational Health Services, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6efe0f7a-7004-40d1-a874-e078f9178df0?from=github-science-health) |
 | **Walmart** | Retail Pharmacy, Student | [Bedford, NS](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health)<br>[Toronto, ON](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-science-health)<br>[Ontario](https://coawp.com/go/975a0f1c-cc72-4f19-8b30-ca0ff51d1d0e?from=github-science-health)<br>[Canada](https://coawp.com/go/2d0c6239-6cb5-4255-8728-ad2cc80ef9bd?from=github-science-health)<br><sub>[+16 more postings](https://coawp.com/?near=6167865&radius=country&field=science_health&company=walmart&q=%22Retail%20Pharmacy%2C%20Student%22&utm_source=github&utm_medium=readme&utm_campaign=science-health)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health) |
 | **Region of Waterloo** | Public Health Inspector, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/ae48d283-0a49-41c5-99d6-467fef36c0ce?from=github-science-health) |
