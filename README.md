@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **133 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **132 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Saskatoon, Montréal, Oakville, Toronto and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Science & Research](#science--research) | 86 | 3 |
-| [Healthcare](#healthcare) | 47 | 4 |
+| [Healthcare](#healthcare) | 46 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
@@ -110,7 +110,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Healthcare
 
-<sub>47 open roles</sub>
+<sub>46 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -119,7 +119,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CN** | Occupational Health Services, Intern | Montréal, QC | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/6efe0f7a-7004-40d1-a874-e078f9178df0?from=github-science-health) |
 | **Walmart** | Retail Pharmacy, Student | [Bedford, NS](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health)<br>[Toronto, ON](https://coawp.com/go/17f40c54-bfef-4472-9adb-a41ae6b20673?from=github-science-health)<br>[Ontario](https://coawp.com/go/975a0f1c-cc72-4f19-8b30-ca0ff51d1d0e?from=github-science-health)<br>[Canada](https://coawp.com/go/2d0c6239-6cb5-4255-8728-ad2cc80ef9bd?from=github-science-health)<br><sub>[+16 more postings](https://coawp.com/?near=6167865&radius=country&field=science_health&company=walmart&q=%22Retail%20Pharmacy%2C%20Student%22&utm_source=github&utm_medium=readme&utm_campaign=science-health)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/a95e6457-83b2-41b7-8f0a-ca07ce98192f?from=github-science-health) |
 | **Region of Waterloo** | Public Health Inspector, Intern | Waterloo, ON | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/ae48d283-0a49-41c5-99d6-467fef36c0ce?from=github-science-health) |
-| **Saskatchewan Health Authority** | Student | Yorkton, SK | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/8cf6c7f0-9e1a-4823-9bff-16c5db854776?from=github-science-health) |
 | **Eldorado Gold Quebec** | Nursing Care, Intern | Val-d'Or, QC | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/a43d28ab-0e60-4c93-ae3f-59981dd5c89b?from=github-science-health) |
 | **Halton Region** | Communicable Disease, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/7fab52c2-14c5-43e6-b642-75ac96da16dd?from=github-science-health) |
 | ↳ | Substance Use Prevention and Harm Reduction, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/a90b5dbc-bae4-483e-b7fe-8d991cbcb60d?from=github-science-health) |
