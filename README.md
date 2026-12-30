@@ -2,7 +2,7 @@
 
 # Canadian Science & Health Internships 2027
 
-Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **132 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 science and health internships and co-ops in Canada, in lab and field science, research and healthcare. **131 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: Saskatoon, Montréal, Oakville, Toronto and Burlington. Terms: Winter and Summer 2027, mostly 4, 6, 8 or 12 months long.
 
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Science & Research](#science--research) | 86 | 3 |
+| [Science & Research](#science--research) | 85 | 3 |
 | [Healthcare](#healthcare) | 46 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [engineering](https://github.com/coawp-com/Canadian-Engineering-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027) and [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027), or [science & health in the US](https://github.com/coawp-com/US-Science-Health-Internships-2027).
 
 ## Science & Research
 
-<sub>86 open roles</sub>
+<sub>85 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -72,7 +72,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Nutrien** | Retail Field – Agronomy Assistant, Intern | [Barrhead, AB](https://coawp.com/go/0172b769-a20c-4a5c-8cda-825109fe257c?from=github-science-health)<br>[Stony Plain, AB](https://coawp.com/go/31141171-0f1a-4d05-887e-f498e839c04d?from=github-science-health)<br>[Fairview, AB](https://coawp.com/go/3ac196dc-c72d-4efa-b443-6f9f0d721557?from=github-science-health)<br>[North Battleford, SK](https://coawp.com/go/e5102220-c79c-4853-8f64-ebfa181f5a2d?from=github-science-health)<br><sub>[+11 more postings](https://coawp.com/?near=6167865&radius=country&field=science_health&company=nutrien&q=%22Retail%20Field%20%E2%80%93%20Agronomy%20Assistant%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=science-health)</sub> | Summer 2027<br><sub>4 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/0172b769-a20c-4a5c-8cda-825109fe257c?from=github-science-health) |
 | **Syngenta** | Technical Field, Intern | Saskatoon, SK | Summer 2027<br><sub>4 or 8 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/30e958cc-f7d4-47b4-b457-e6ab4b0fc0d4?from=github-science-health) |
 | **AECOM** | Environmental Science, Intern | Mississauga, ON | Winter, Summer 2027<br><sub>6 or 12 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/83986532-7936-4bf3-8609-3f1bfffb9214?from=github-science-health) |
-| **Kenvue** | Laboratory Technician, Co-op | Guelph, ON | 8 or 12 months | Dec 8 | [Apply ↗](https://coawp.com/go/bd0655b8-7e5a-4dec-9446-e67b680b8da3?from=github-science-health) |
 | **Domtar** | Operations Forestry – Northwest Woodlands, Intern | Thunder Bay, ON | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/fc26b658-3e54-4e29-bd02-8b07111e84d7?from=github-science-health) |
 | **SSR Mining** | Exploration, Intern | Saskatoon, SK | Summer 2027<br><sub>5 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/979ca1b1-d154-408e-92a6-38d72d8e3a92?from=github-science-health) |
 | **BASF** | Canola Seed Production Summer Associate | Lethbridge, AB | Summer 2027<br><sub>4 or 6 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a07c84f5-f810-4f52-8e62-af25bc8d68f7?from=github-science-health) |
